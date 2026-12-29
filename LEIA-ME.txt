@@ -1,0 +1,8 @@
+Smash Mania - projeto Android (nao e um APK)
+Requisitos: Android Studio, JDK 17, Android SDK 35, Gradle 8.9.
+Abra esta pasta no Android Studio e sincronize o projeto com o Gradle.
+Se solicitado, instale SDK 35 e configure o Gradle 8.9.
+Para gerar APK de teste: Build > Build Bundle(s) / APK(s) > Build APK(s).
+Saida: app/build/outputs/apk/debug/app-debug.apk
+Para distribuicao: gere um APK assinado pelo menu Build > Generate Signed Bundle / APK.
+O jogo usa WebView e armazenamento local. O projeto nao foi compilado ou testado em Android neste ambiente.
